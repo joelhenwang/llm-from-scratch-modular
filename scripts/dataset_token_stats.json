@@ -1,0 +1,1154 @@
+{
+  "root_dir": "datasets/dolma3_CC_only",
+  "num_files": 229,
+  "num_docs": 2045228,
+  "total_tokens": 2913421493,
+  "avg_tokens_per_doc": 1424.4971675529573,
+  "per_file": [
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_art_and_design/shard_00000414.jsonl.zst",
+      "docs": 12101,
+      "tokens": 15713185
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_art_and_design/shard_00000561.jsonl.zst",
+      "docs": 918,
+      "tokens": 1258907
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_crime_and_law/shard_00000171.jsonl.zst",
+      "docs": 10654,
+      "tokens": 15913242
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_crime_and_law/shard_00000509.jsonl.zst",
+      "docs": 10968,
+      "tokens": 15647491
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_crime_and_law/shard_00000597.jsonl.zst",
+      "docs": 4124,
+      "tokens": 6029206
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_education_and_jobs/shard_00000017.jsonl.zst",
+      "docs": 11234,
+      "tokens": 15306686
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_education_and_jobs/shard_00000092.jsonl.zst",
+      "docs": 11306,
+      "tokens": 15239713
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_education_and_jobs/shard_00000473.jsonl.zst",
+      "docs": 11265,
+      "tokens": 15324680
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_education_and_jobs/shard_00000482.jsonl.zst",
+      "docs": 1035,
+      "tokens": 1372807
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_education_and_jobs/shard_00000588.jsonl.zst",
+      "docs": 6393,
+      "tokens": 8400885
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_electronics_and_hardware/shard_00000137.jsonl.zst",
+      "docs": 11875,
+      "tokens": 16230526
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_electronics_and_hardware/shard_00000455.jsonl.zst",
+      "docs": 12419,
+      "tokens": 15833975
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_electronics_and_hardware/shard_00000571.jsonl.zst",
+      "docs": 9578,
+      "tokens": 12700202
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_entertainment/shard_00000004.jsonl.zst",
+      "docs": 10413,
+      "tokens": 17349506
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_entertainment/shard_00000434.jsonl.zst",
+      "docs": 10359,
+      "tokens": 17461668
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_entertainment/shard_00000469.jsonl.zst",
+      "docs": 10509,
+      "tokens": 17339591
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_entertainment/shard_00000564.jsonl.zst",
+      "docs": 10547,
+      "tokens": 17331874
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_entertainment/shard_00000577.jsonl.zst",
+      "docs": 10523,
+      "tokens": 17409698
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_entertainment/shard_00000631.jsonl.zst",
+      "docs": 798,
+      "tokens": 1150879
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_entertainment/shard_00000658.jsonl.zst",
+      "docs": 10637,
+      "tokens": 17287145
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_entertainment/shard_00000714.jsonl.zst",
+      "docs": 8069,
+      "tokens": 13372662
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_fashion_and_beauty/shard_00000192.jsonl.zst",
+      "docs": 145,
+      "tokens": 128402
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_finance_and_business/shard_00000080.jsonl.zst",
+      "docs": 11170,
+      "tokens": 15255865
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_finance_and_business/shard_00000225.jsonl.zst",
+      "docs": 11063,
+      "tokens": 15380919
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_finance_and_business/shard_00000439.jsonl.zst",
+      "docs": 5897,
+      "tokens": 7862483
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_finance_and_business/shard_00000496.jsonl.zst",
+      "docs": 9891,
+      "tokens": 13339797
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_food_and_dining/shard_00000213.jsonl.zst",
+      "docs": 13071,
+      "tokens": 16068249
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_food_and_dining/shard_00000527.jsonl.zst",
+      "docs": 1812,
+      "tokens": 2319319
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_games/shard_00000154.jsonl.zst",
+      "docs": 9269,
+      "tokens": 18060742
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_games/shard_00000161.jsonl.zst",
+      "docs": 6581,
+      "tokens": 12545127
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_games/shard_00000461.jsonl.zst",
+      "docs": 9656,
+      "tokens": 17850808
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_games/shard_00000566.jsonl.zst",
+      "docs": 9591,
+      "tokens": 17796906
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_games/shard_00000634.jsonl.zst",
+      "docs": 9609,
+      "tokens": 17802879
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_games/shard_00000683.jsonl.zst",
+      "docs": 1471,
+      "tokens": 2749493
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_health/shard_00000100.jsonl.zst",
+      "docs": 9349,
+      "tokens": 17224000
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_health/shard_00000111.jsonl.zst",
+      "docs": 9146,
+      "tokens": 17288550
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_health/shard_00000451.jsonl.zst",
+      "docs": 9305,
+      "tokens": 17311195
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_health/shard_00000515.jsonl.zst",
+      "docs": 9228,
+      "tokens": 17248480
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_health/shard_00000567.jsonl.zst",
+      "docs": 9221,
+      "tokens": 17247846
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_health/shard_00000576.jsonl.zst",
+      "docs": 9291,
+      "tokens": 17173994
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_health/shard_00000636.jsonl.zst",
+      "docs": 4576,
+      "tokens": 8313423
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_health/shard_00000642.jsonl.zst",
+      "docs": 9189,
+      "tokens": 17300660
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_health/shard_00000695.jsonl.zst",
+      "docs": 3154,
+      "tokens": 5902575
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_history_and_geography/shard_00000291.jsonl.zst",
+      "docs": 7116,
+      "tokens": 18915136
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_history_and_geography/shard_00000539.jsonl.zst",
+      "docs": 7604,
+      "tokens": 18496686
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_home_and_hobbies/shard_00000049.jsonl.zst",
+      "docs": 4301,
+      "tokens": 5317692
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_home_and_hobbies/shard_00000134.jsonl.zst",
+      "docs": 5144,
+      "tokens": 6607256
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_industrial/shard_00000374.jsonl.zst",
+      "docs": 13825,
+      "tokens": 13973140
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_industrial/shard_00000543.jsonl.zst",
+      "docs": 5728,
+      "tokens": 5773466
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_literature/shard_00000341.jsonl.zst",
+      "docs": 5647,
+      "tokens": 20817473
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_literature/shard_00000450.jsonl.zst",
+      "docs": 6037,
+      "tokens": 20392964
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_literature/shard_00000537.jsonl.zst",
+      "docs": 5749,
+      "tokens": 20613890
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_literature/shard_00000589.jsonl.zst",
+      "docs": 3204,
+      "tokens": 11168807
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_literature/shard_00000617.jsonl.zst",
+      "docs": 5788,
+      "tokens": 20516834
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_literature/shard_00000677.jsonl.zst",
+      "docs": 614,
+      "tokens": 1995342
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_politics/shard_00000108.jsonl.zst",
+      "docs": 6359,
+      "tokens": 12533646
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_politics/shard_00000512.jsonl.zst",
+      "docs": 7625,
+      "tokens": 16015767
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_religion/shard_00000126.jsonl.zst",
+      "docs": 6637,
+      "tokens": 19549982
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_religion/shard_00000228.jsonl.zst",
+      "docs": 902,
+      "tokens": 2507584
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_religion/shard_00000405.jsonl.zst",
+      "docs": 2163,
+      "tokens": 6042136
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000122.jsonl.zst",
+      "docs": 7476,
+      "tokens": 18867165
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000381.jsonl.zst",
+      "docs": 8061,
+      "tokens": 18408398
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000540.jsonl.zst",
+      "docs": 8123,
+      "tokens": 18402748
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000637.jsonl.zst",
+      "docs": 8292,
+      "tokens": 18264660
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000675.jsonl.zst",
+      "docs": 8110,
+      "tokens": 18309672
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000702.jsonl.zst",
+      "docs": 8352,
+      "tokens": 18207503
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000730.jsonl.zst",
+      "docs": 8217,
+      "tokens": 18273652
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000742.jsonl.zst",
+      "docs": 8224,
+      "tokens": 18325557
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000767.jsonl.zst",
+      "docs": 8114,
+      "tokens": 18320638
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000770.jsonl.zst",
+      "docs": 8331,
+      "tokens": 18233403
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000794.jsonl.zst",
+      "docs": 8500,
+      "tokens": 18072271
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000798.jsonl.zst",
+      "docs": 8125,
+      "tokens": 18389567
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000814.jsonl.zst",
+      "docs": 5469,
+      "tokens": 12245476
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000822.jsonl.zst",
+      "docs": 8032,
+      "tokens": 18337824
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000840.jsonl.zst",
+      "docs": 8054,
+      "tokens": 18386976
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000856.jsonl.zst",
+      "docs": 8073,
+      "tokens": 18350581
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_science_math_and_technology/shard_00000872.jsonl.zst",
+      "docs": 4249,
+      "tokens": 9750224
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_social_life/shard_00000082.jsonl.zst",
+      "docs": 662,
+      "tokens": 1175061
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_social_life/shard_00000109.jsonl.zst",
+      "docs": 2574,
+      "tokens": 5065072
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000010.jsonl.zst",
+      "docs": 12307,
+      "tokens": 15545961
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000596.jsonl.zst",
+      "docs": 12619,
+      "tokens": 15308170
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000699.jsonl.zst",
+      "docs": 12790,
+      "tokens": 15296401
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000745.jsonl.zst",
+      "docs": 12696,
+      "tokens": 15313284
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000784.jsonl.zst",
+      "docs": 12666,
+      "tokens": 15311235
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000807.jsonl.zst",
+      "docs": 12915,
+      "tokens": 15181685
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000827.jsonl.zst",
+      "docs": 12820,
+      "tokens": 15220047
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000848.jsonl.zst",
+      "docs": 12790,
+      "tokens": 15251022
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000865.jsonl.zst",
+      "docs": 13127,
+      "tokens": 15073975
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software/shard_00000880.jsonl.zst",
+      "docs": 12871,
+      "tokens": 14729074
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software_development/shard_00000503.jsonl.zst",
+      "docs": 10362,
+      "tokens": 18058037
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software_development/shard_00000583.jsonl.zst",
+      "docs": 9926,
+      "tokens": 18290617
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software_development/shard_00000638.jsonl.zst",
+      "docs": 10167,
+      "tokens": 18169243
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_software_development/shard_00000686.jsonl.zst",
+      "docs": 7553,
+      "tokens": 12624551
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_sports_and_fitness/shard_00000098.jsonl.zst",
+      "docs": 7207,
+      "tokens": 9269249
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_sports_and_fitness/shard_00000231.jsonl.zst",
+      "docs": 5541,
+      "tokens": 7186593
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_transportation/shard_00000356.jsonl.zst",
+      "docs": 10614,
+      "tokens": 12401763
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_travel_and_tourism/shard_00000295.jsonl.zst",
+      "docs": 1792,
+      "tokens": 2788436
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_19_travel_and_tourism/shard_00000359.jsonl.zst",
+      "docs": 99,
+      "tokens": 132643
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_art_and_design/shard_00000197.jsonl.zst",
+      "docs": 12634,
+      "tokens": 12749579
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_crime_and_law/shard_00000209.jsonl.zst",
+      "docs": 12191,
+      "tokens": 15034178
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_crime_and_law/shard_00000456.jsonl.zst",
+      "docs": 12546,
+      "tokens": 14807396
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_crime_and_law/shard_00000570.jsonl.zst",
+      "docs": 748,
+      "tokens": 881995
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_education_and_jobs/shard_00000246.jsonl.zst",
+      "docs": 12989,
+      "tokens": 14485657
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_education_and_jobs/shard_00000351.jsonl.zst",
+      "docs": 7896,
+      "tokens": 8612004
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_education_and_jobs/shard_00000531.jsonl.zst",
+      "docs": 12911,
+      "tokens": 14618609
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_education_and_jobs/shard_00000607.jsonl.zst",
+      "docs": 7592,
+      "tokens": 8459630
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_electronics_and_hardware/shard_00000368.jsonl.zst",
+      "docs": 13705,
+      "tokens": 14998877
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_electronics_and_hardware/shard_00000548.jsonl.zst",
+      "docs": 13749,
+      "tokens": 15057798
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_electronics_and_hardware/shard_00000621.jsonl.zst",
+      "docs": 6383,
+      "tokens": 6864302
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_entertainment/shard_00000415.jsonl.zst",
+      "docs": 11283,
+      "tokens": 17003843
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_entertainment/shard_00000424.jsonl.zst",
+      "docs": 10994,
+      "tokens": 17192473
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_entertainment/shard_00000551.jsonl.zst",
+      "docs": 11486,
+      "tokens": 16914173
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_entertainment/shard_00000559.jsonl.zst",
+      "docs": 11205,
+      "tokens": 17092992
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_entertainment/shard_00000610.jsonl.zst",
+      "docs": 10072,
+      "tokens": 14237541
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_entertainment/shard_00000632.jsonl.zst",
+      "docs": 11242,
+      "tokens": 17083507
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_entertainment/shard_00000693.jsonl.zst",
+      "docs": 6752,
+      "tokens": 9813968
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_fashion_and_beauty/shard_00000125.jsonl.zst",
+      "docs": 143,
+      "tokens": 124864
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_finance_and_business/shard_00000096.jsonl.zst",
+      "docs": 12052,
+      "tokens": 14768495
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_finance_and_business/shard_00000113.jsonl.zst",
+      "docs": 12214,
+      "tokens": 14650278
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_finance_and_business/shard_00000500.jsonl.zst",
+      "docs": 8782,
+      "tokens": 10717296
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_finance_and_business/shard_00000501.jsonl.zst",
+      "docs": 4907,
+      "tokens": 5732520
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_food_and_dining/shard_00000494.jsonl.zst",
+      "docs": 14646,
+      "tokens": 15062122
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_food_and_dining/shard_00000584.jsonl.zst",
+      "docs": 447,
+      "tokens": 448084
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_games/shard_00000006.jsonl.zst",
+      "docs": 2735,
+      "tokens": 4274382
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_games/shard_00000128.jsonl.zst",
+      "docs": 10103,
+      "tokens": 17535598
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_games/shard_00000489.jsonl.zst",
+      "docs": 10398,
+      "tokens": 17319996
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_games/shard_00000582.jsonl.zst",
+      "docs": 10684,
+      "tokens": 17111932
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_games/shard_00000644.jsonl.zst",
+      "docs": 10381,
+      "tokens": 17185305
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_games/shard_00000705.jsonl.zst",
+      "docs": 2264,
+      "tokens": 3441542
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_health/shard_00000107.jsonl.zst",
+      "docs": 11397,
+      "tokens": 15813585
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_health/shard_00000114.jsonl.zst",
+      "docs": 11584,
+      "tokens": 15691651
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_health/shard_00000481.jsonl.zst",
+      "docs": 11345,
+      "tokens": 15828774
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_health/shard_00000488.jsonl.zst",
+      "docs": 11334,
+      "tokens": 15859388
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_health/shard_00000565.jsonl.zst",
+      "docs": 11304,
+      "tokens": 15805382
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_health/shard_00000606.jsonl.zst",
+      "docs": 8973,
+      "tokens": 12319541
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_health/shard_00000627.jsonl.zst",
+      "docs": 5650,
+      "tokens": 7961930
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_history_and_geography/shard_00000385.jsonl.zst",
+      "docs": 9556,
+      "tokens": 17215432
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_history_and_geography/shard_00000542.jsonl.zst",
+      "docs": 4717,
+      "tokens": 7884892
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_home_and_hobbies/shard_00000077.jsonl.zst",
+      "docs": 5145,
+      "tokens": 5560405
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_home_and_hobbies/shard_00000089.jsonl.zst",
+      "docs": 4269,
+      "tokens": 4323720
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_industrial/shard_00000102.jsonl.zst",
+      "docs": 14690,
+      "tokens": 13438017
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_industrial/shard_00000521.jsonl.zst",
+      "docs": 4718,
+      "tokens": 4408171
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_literature/shard_00000193.jsonl.zst",
+      "docs": 7789,
+      "tokens": 19385842
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_literature/shard_00000320.jsonl.zst",
+      "docs": 4695,
+      "tokens": 11781634
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_literature/shard_00000519.jsonl.zst",
+      "docs": 7690,
+      "tokens": 19443642
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_literature/shard_00000591.jsonl.zst",
+      "docs": 7213,
+      "tokens": 17231576
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_politics/shard_00000116.jsonl.zst",
+      "docs": 7602,
+      "tokens": 12081433
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_politics/shard_00000145.jsonl.zst",
+      "docs": 6327,
+      "tokens": 10188131
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_religion/shard_00000117.jsonl.zst",
+      "docs": 8974,
+      "tokens": 18201997
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_religion/shard_00000480.jsonl.zst",
+      "docs": 780,
+      "tokens": 1304228
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000321.jsonl.zst",
+      "docs": 11003,
+      "tokens": 16285728
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000518.jsonl.zst",
+      "docs": 10980,
+      "tokens": 16344222
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000600.jsonl.zst",
+      "docs": 11295,
+      "tokens": 16169743
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000659.jsonl.zst",
+      "docs": 3971,
+      "tokens": 5827957
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000678.jsonl.zst",
+      "docs": 11027,
+      "tokens": 16291476
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000733.jsonl.zst",
+      "docs": 11042,
+      "tokens": 16371665
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000774.jsonl.zst",
+      "docs": 11046,
+      "tokens": 16271088
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000802.jsonl.zst",
+      "docs": 11070,
+      "tokens": 16426989
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000825.jsonl.zst",
+      "docs": 11154,
+      "tokens": 16233919
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000844.jsonl.zst",
+      "docs": 11053,
+      "tokens": 16353120
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000861.jsonl.zst",
+      "docs": 11255,
+      "tokens": 16168303
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000874.jsonl.zst",
+      "docs": 10879,
+      "tokens": 16323020
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_science_math_and_technology/shard_00000885.jsonl.zst",
+      "docs": 5599,
+      "tokens": 8029793
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_social_life/shard_00000294.jsonl.zst",
+      "docs": 287,
+      "tokens": 449012
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_social_life/shard_00000329.jsonl.zst",
+      "docs": 3010,
+      "tokens": 4776955
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software/shard_00000433.jsonl.zst",
+      "docs": 14498,
+      "tokens": 14070804
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software/shard_00000651.jsonl.zst",
+      "docs": 14620,
+      "tokens": 14103772
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software/shard_00000718.jsonl.zst",
+      "docs": 14653,
+      "tokens": 13955674
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software/shard_00000757.jsonl.zst",
+      "docs": 14982,
+      "tokens": 13802756
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software/shard_00000787.jsonl.zst",
+      "docs": 14952,
+      "tokens": 13866307
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software/shard_00000809.jsonl.zst",
+      "docs": 14890,
+      "tokens": 13882404
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software/shard_00000830.jsonl.zst",
+      "docs": 15015,
+      "tokens": 13794396
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software/shard_00000851.jsonl.zst",
+      "docs": 15373,
+      "tokens": 13600613
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software/shard_00000867.jsonl.zst",
+      "docs": 6826,
+      "tokens": 6021837
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software_development/shard_00000407.jsonl.zst",
+      "docs": 12450,
+      "tokens": 16614653
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software_development/shard_00000546.jsonl.zst",
+      "docs": 12585,
+      "tokens": 16482942
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software_development/shard_00000615.jsonl.zst",
+      "docs": 12483,
+      "tokens": 16537049
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_software_development/shard_00000667.jsonl.zst",
+      "docs": 296,
+      "tokens": 401477
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_sports_and_fitness/shard_00000095.jsonl.zst",
+      "docs": 4604,
+      "tokens": 4938033
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_sports_and_fitness/shard_00000105.jsonl.zst",
+      "docs": 8052,
+      "tokens": 8854776
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_transportation/shard_00000164.jsonl.zst",
+      "docs": 10464,
+      "tokens": 10296687
+    },
+    {
+      "file": "datasets/dolma3_CC_only/common_crawl-high-quality_20_travel_and_tourism/shard_00000271.jsonl.zst",
+      "docs": 1979,
+      "tokens": 2302550
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/adult_content.00000044.jsonl.zst",
+      "docs": 221,
+      "tokens": 148436
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/art_and_design.00000250.jsonl.zst",
+      "docs": 4502,
+      "tokens": 3734175
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/crime_and_law.00000364.jsonl.zst",
+      "docs": 9669,
+      "tokens": 4851676
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/education_and_jobs.00000478.jsonl.zst",
+      "docs": 17352,
+      "tokens": 16828138
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/education_and_jobs.00000594.jsonl.zst",
+      "docs": 361,
+      "tokens": 183552
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/electronics_and_hardware.00000283.jsonl.zst",
+      "docs": 7709,
+      "tokens": 7366359
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/entertainment.00000343.jsonl.zst",
+      "docs": 10301,
+      "tokens": 8605681
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/fashion_and_beauty.00000000.jsonl.zst",
+      "docs": 2070,
+      "tokens": 1315257
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/finance_and_business.00000094.jsonl.zst",
+      "docs": 13415,
+      "tokens": 16664881
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/finance_and_business.00000441.jsonl.zst",
+      "docs": 9070,
+      "tokens": 11996176
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/food_and_dining.00000380.jsonl.zst",
+      "docs": 2964,
+      "tokens": 3034837
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/games.00000257.jsonl.zst",
+      "docs": 10169,
+      "tokens": 9229618
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/health.00000421.jsonl.zst",
+      "docs": 13552,
+      "tokens": 17946637
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/health.00000555.jsonl.zst",
+      "docs": 5377,
+      "tokens": 7310716
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/history_and_geography.00000523.jsonl.zst",
+      "docs": 11474,
+      "tokens": 11176197
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/home_and_hobbies.00000168.jsonl.zst",
+      "docs": 4902,
+      "tokens": 4407858
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/industrial.00000460.jsonl.zst",
+      "docs": 2180,
+      "tokens": 2269592
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/literature.00000282.jsonl.zst",
+      "docs": 16968,
+      "tokens": 17811440
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/literature.00000535.jsonl.zst",
+      "docs": 4289,
+      "tokens": 5236324
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/politics.00000379.jsonl.zst",
+      "docs": 11162,
+      "tokens": 14388142
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/religion.00000313.jsonl.zst",
+      "docs": 5118,
+      "tokens": 6908328
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000516.jsonl.zst",
+      "docs": 15066,
+      "tokens": 17415765
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000522.jsonl.zst",
+      "docs": 14856,
+      "tokens": 17451272
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000639.jsonl.zst",
+      "docs": 13046,
+      "tokens": 17793241
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000643.jsonl.zst",
+      "docs": 14073,
+      "tokens": 17942822
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000711.jsonl.zst",
+      "docs": 13975,
+      "tokens": 17850567
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000746.jsonl.zst",
+      "docs": 15508,
+      "tokens": 17452412
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000780.jsonl.zst",
+      "docs": 14853,
+      "tokens": 17527734
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000799.jsonl.zst",
+      "docs": 15368,
+      "tokens": 17410040
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000818.jsonl.zst",
+      "docs": 15503,
+      "tokens": 17248600
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000836.jsonl.zst",
+      "docs": 13809,
+      "tokens": 17864298
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000852.jsonl.zst",
+      "docs": 15172,
+      "tokens": 17349574
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000864.jsonl.zst",
+      "docs": 15244,
+      "tokens": 17536273
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/science_math_and_technology.00000876.jsonl.zst",
+      "docs": 12792,
+      "tokens": 14226926
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/social_life.00000388.jsonl.zst",
+      "docs": 4536,
+      "tokens": 4410927
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/software.00000106.jsonl.zst",
+      "docs": 21546,
+      "tokens": 14181528
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/software.00000437.jsonl.zst",
+      "docs": 5240,
+      "tokens": 4192503
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/software_development.00000252.jsonl.zst",
+      "docs": 16582,
+      "tokens": 18892813
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/software_development.00000507.jsonl.zst",
+      "docs": 15903,
+      "tokens": 19109065
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/software_development.00000579.jsonl.zst",
+      "docs": 15870,
+      "tokens": 19155551
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/software_development.00000641.jsonl.zst",
+      "docs": 16460,
+      "tokens": 18668695
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/software_development.00000688.jsonl.zst",
+      "docs": 16435,
+      "tokens": 18756276
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/software_development.00000724.jsonl.zst",
+      "docs": 16091,
+      "tokens": 18755244
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/software_development.00000753.jsonl.zst",
+      "docs": 2062,
+      "tokens": 3069250
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/sports_and_fitness.00000073.jsonl.zst",
+      "docs": 5203,
+      "tokens": 4335072
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/transportation.00000410.jsonl.zst",
+      "docs": 3035,
+      "tokens": 3045066
+    },
+    {
+      "file": "datasets/dolma3_CC_only/stem-heavy-crawl/travel_and_tourism.00000018.jsonl.zst",
+      "docs": 1143,
+      "tokens": 883457
+    }
+  ]
+}

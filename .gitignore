@@ -1,0 +1,62 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging/build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.pyre/
+.tox/
+.nox/
+
+# Jupyter and editor/system files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and local runtime output
+*.log
+logs/
+runs/
+wandb/
+
+# Model/training artifacts
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Large local datasets and generated preprocessing outputs
+data/
+datasets/
+parquet_out/
+pretokenized_shards/
+
+# If these are created at repo root in future runs
+parquet_out_test/
+pretokenized_shards_test/
+test_dataset/
+
+# Optional local config
+.env
+.env.*
